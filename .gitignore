@@ -1,0 +1,56 @@
+# Compiled binaries
+*.o
+*.a
+*.so
+*.exe
+*.out
+*.dll
+
+# Executable files
+C_project
+C_project.exe
+
+# Debug files
+*.dSYM/
+*.su
+*.gch
+*.pch
+*.elf
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build directories
+build/
+dist/
+bin/
+obj/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS specific
+Thumbs.db
+.Thumbs.db
+
+# Dependencies
+dependencies/
+libs/
+
+# Python cache (if using any Python tools)
+__pycache__/
+*.py[cod]
+*$py.class
